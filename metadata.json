@@ -1,0 +1,6 @@
+{
+  "name": "Destination Navigator",
+  "description": "Planviry - Book flights, hotels, vacation rentals, cars, trains, buses, and cruises, and explore curated destination guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
